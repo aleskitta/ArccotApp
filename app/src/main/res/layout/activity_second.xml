@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:orientation="vertical"
+              android:padding="16dp">
+
+    <TextView
+            android:id="@+id/tvSecond"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="График функции arccot(x)"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    <com.example.arccotapp.ArccotGraphView
+            android:id="@+id/graphView"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="16dp"
+            android:background="#F5F5F5" />
+
+    <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="На графике показана кривая y = arccot(x) для x ∈ (0; 10]. Введённое вами значение отмечается красной точкой."
+            android:textSize="14sp" />
+
+    <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Назад (или свайп вправо)" />
+
+
+</LinearLayout>

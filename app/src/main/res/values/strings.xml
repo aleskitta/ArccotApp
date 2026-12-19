@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ArccotApp</string>
+    <string-array name="angle_units">
+        <item>Радианы</item>
+        <item>Градусы</item>
+    </string-array>
+</resources>
